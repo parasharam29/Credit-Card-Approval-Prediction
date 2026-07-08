@@ -1,4 +1,4 @@
-App Link: https://ai-ml-smartbridge-project-credit-card.onrender.com
+View your app in vercel.app:https://credit-card-approval-prediction-iota.vercel.app/
 
 Credit-Card-Approval-Prediction
 
