@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applicant Demographics Form - Credit Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="/" class="logo">
+                💳 SmartPredict
+            </a>
+            <nav class="nav-links">
+                <a href="/">Home</a>
+                <a href="/predict">Predict Approval</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>Applicant Credit Demographics</h2>
+            <p>Please fill out the form below with valid demographic details. All inputs are evaluated live by our machine learning model.</p>
+            
+            <form action="/result" method="POST">
+                <div class="form-grid">
+                    <!-- CODE_GENDER -->
+                    <div class="form-group">
+                        <label for="gender">Gender</label>
+                        <select name="gender" id="gender" required>
+                            <option value="F">Female</option>
+                            <option value="M">Male</option>
+                        </select>
+                    </div>
+
+                    <!-- FLAG_OWN_CAR -->
+                    <div class="form-group">
+                        <label for="own_car">Owns Car</label>
+                        <select name="own_car" id="own_car" required>
+                            <option value="N">No</option>
+                            <option value="Y">Yes</option>
+                        </select>
+                    </div>
+
+                    <!-- FLAG_OWN_REALTY -->
+                    <div class="form-group">
+                        <label for="own_realty">Owns Realty / Property</label>
+                        <select name="own_realty" id="own_realty" required>
+                            <option value="Y">Yes</option>
+                            <option value="N">No</option>
+                        </select>
+                    </div>
+
+                    <!-- CNT_CHILDREN -->
+                    <div class="form-group">
+                        <label for="children">Number of Children</label>
+                        <input type="number" name="children" id="children" min="0" max="15" value="0" required>
+                    </div>
+
+                    <!-- AMT_INCOME_TOTAL -->
+                    <div class="form-group">
+                        <label for="income">Annual Total Income ($)</label>
+                        <input type="number" name="income" id="income" min="1000" max="5000000" value="50000" required>
+                    </div>
+
+                    <!-- NAME_INCOME_TYPE -->
+                    <div class="form-group">
+                        <label for="income_type">Income Source Type</label>
+                        <select name="income_type" id="income_type" required>
+                            <option value="Working">Working</option>
+                            <option value="Commercial associate">Commercial Associate</option>
+                            <option value="Pensioner">Pensioner</option>
+                            <option value="State servant">State Servant</option>
+                            <option value="Student">Student</option>
+                        </select>
+                    </div>
+
+                    <!-- NAME_EDUCATION_TYPE -->
+                    <div class="form-group">
+                        <label for="education">Highest Education Level</label>
+                        <select name="education" id="education" required>
+                            <option value="Secondary / secondary special">Secondary / High School</option>
+                            <option value="Higher education">Higher Education / Degree</option>
+                            <option value="Incomplete higher">Incomplete Higher Education</option>
+                            <option value="Lower secondary">Lower Secondary</option>
+                            <option value="Academic degree">Academic Degree / Doctorate</option>
+                        </select>
+                    </div>
+
+                    <!-- NAME_HOUSING_TYPE -->
+                    <div class="form-group">
+                        <label for="housing">Housing / Living Situation</label>
+                        <select name="housing" id="housing" required>
+                            <option value="House / apartment">House / Apartment (Owned)</option>
+                            <option value="With parents">Living with Parents</option>
+                            <option value="Municipal apartment">Municipal Apartment</option>
+                            <option value="Rented apartment">Rented Apartment</option>
+                            <option value="Office apartment">Office Apartment</option>
+                            <option value="Co-op apartment">Co-op Apartment</option>
+                        </select>
+                    </div>
+
+                    <!-- DAYS_BIRTH (Age) -->
+                    <div class="form-group">
+                        <label for="age">Age (in years)</label>
+                        <input type="number" name="age" id="age" min="18" max="100" value="35" required>
+                    </div>
+
+                    <!-- DAYS_EMPLOYED (Work experience) -->
+                    <div class="form-group">
+                        <label for="work_exp">Employment Duration (in years)</label>
+                        <input type="number" name="work_exp" id="work_exp" min="0" max="60" value="5" required>
+                    </div>
+
+                    <!-- OCCUPATION_TYPE -->
+                    <div class="form-group">
+                        <label for="occupation">Occupation Type</label>
+                        <select name="occupation" id="occupation" required>
+                            <option value="Laborers">Laborers</option>
+                            <option value="Core staff">Core Staff</option>
+                            <option value="Sales staff">Sales Staff</option>
+                            <option value="Managers">Managers</option>
+                            <option value="Drivers">Drivers</option>
+                            <option value="High skill tech staff">High Skill Tech Staff</option>
+                            <option value="Accountants">Accountants</option>
+                            <option value="Medicine staff">Medicine Staff</option>
+                            <option value="Cooking staff">Cooking Staff</option>
+                            <option value="Security staff">Security Staff</option>
+                            <option value="Cleaning staff">Cleaning Staff</option>
+                            <option value="Private service staff">Private Service Staff</option>
+                            <option value="Low-skill Laborers">Low-Skill Laborers</option>
+                            <option value="Waiters/barmen staff">Waiters/Barmen Staff</option>
+                            <option value="Secretaries">Secretaries</option>
+                            <option value="HR staff">HR Staff</option>
+                            <option value="Realty agents">Realty Agents</option>
+                            <option value="IT staff">IT Staff</option>
+                        </select>
+                    </div>
+
+                    <!-- CNT_FAM_MEMBERS -->
+                    <div class="form-group">
+                        <label for="family_members">Family Members Count</label>
+                        <input type="number" name="family_members" id="family_members" min="1" max="20" value="2" required>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 1rem;">
+                    <button type="submit" class="btn btn-primary" style="flex: 1;">Generate Prediction</button>
+                    <button type="reset" class="btn btn-secondary">Reset Form</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SmartBridge Internship Project. Built with Flask & Scikit-Learn.</p>
+    </footer>
+</body>
+</html>

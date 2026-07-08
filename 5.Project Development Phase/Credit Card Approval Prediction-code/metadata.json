@@ -1,0 +1,6 @@
+{
+  "name": "Credit Card Approval Predictor",
+  "description": "Interactive machine learning credit card approval predictor with advanced professional exploratory EDA dashboard, decision risk analysis, and model comparison arena.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBridge Credit Card Approval Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="/" class="logo">
+                💳 SmartPredict
+            </a>
+            <nav class="nav-links">
+                <a href="/">Home</a>
+                <a href="/predict">Predict Approval</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="card card-hero">
+            <h1>Credit Card Approval Predictor</h1>
+            <p>Using state-of-the-art Machine Learning models to analyze demographics and financial stability to assess credit eligibility and predict card approval in seconds.</p>
+            <div style="margin-top: 1.5rem;">
+                <a href="/predict" class="btn btn-primary">Start Prediction</a>
+            </div>
+        </div>
+
+        <h2>Project Features & Process</h2>
+        <div class="features-grid">
+            <div class="feature-item">
+                <div class="feature-title">📊 Exploratory Data Analysis</div>
+                <p style="font-size: 0.95rem; margin-bottom: 0;">Univariate & multivariate analytics on the credit payment status data and demographic parameters.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-title">🧠 Machine Learning Models</div>
+                <p style="font-size: 0.95rem; margin-bottom: 0;">Optimized predictions powered by Random Forest, Decision Tree, and Logistic Regression algorithms.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-title">🛡️ Robust Verification</div>
+                <p style="font-size: 0.95rem; margin-bottom: 0;">High accuracy and reliability evaluated using classification reports, confusion matrices, and ROC-AUC metrics.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SmartBridge Internship Project. Built with Flask & Scikit-Learn.</p>
+    </footer>
+</body>
+</html>

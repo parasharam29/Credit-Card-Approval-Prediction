@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result - Credit Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="/" class="logo">
+                💳 SmartPredict
+            </a>
+            <nav class="nav-links">
+                <a href="/">Home</a>
+                <a href="/predict">Predict Approval</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>Evaluation Summary</h2>
+            
+            {% if prediction == 1 %}
+            <div class="result-box approved">
+                <div class="result-icon">🎉</div>
+                <div class="result-title approved">Credit Card Approved!</div>
+                <p class="result-details">
+                    The applicant meets the creditworthiness standards based on our predictive modeling assessment. 
+                    <br><strong>Confidence Score:</strong> {{ confidence }}%
+                </p>
+            </div>
+            {% else %}
+            <div class="result-box rejected">
+                <div class="result-icon">⚠️</div>
+                <div class="result-title rejected">Credit Card Rejected</div>
+                <p class="result-details">
+                    The model identifies potential credit default risks based on historical repayment profiles.
+                    <br><strong>Confidence Score:</strong> {{ confidence }}%
+                </p>
+            </div>
+            {% endif %}
+
+            <div style="margin-top: 2rem; text-align: center;">
+                <a href="/predict" class="btn btn-primary">Test Another Profile</a>
+                <a href="/" class="btn btn-secondary" style="margin-left: 1rem;">Back to Home</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SmartBridge Internship Project. Built with Flask & Scikit-Learn.</p>
+    </footer>
+</body>
+</html>
