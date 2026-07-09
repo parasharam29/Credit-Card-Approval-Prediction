@@ -1,4 +1,5 @@
-View your app in vercel.app:https://credit-card-approval-prediction-iota.vercel.app/
+View your app in vercel:https://vercel.com/parasharam29s-projects/credit-card-approval-prediction1
+
 
 Credit-Card-Approval-Prediction
 
