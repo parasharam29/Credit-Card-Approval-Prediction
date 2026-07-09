@@ -1,12 +1,12 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="View your app in vercel.app:https://credit-card-approval-prediction-iota.vercel.app/" />
+<img width="1200" height="475" alt="GHBanner" src="View your app in vercel:https://credit-card-approval-prediction1.vercel.app/" />
 </div>
 
 # Run and deploy your vercel app
 
 This contains everything you need to run your app locally.
 
- view your app in vercel:https://vercel.com/parasharam29s-projects/credit-card-approval-prediction1
+ view your app in vercel:https://credit-card-approval-prediction1.vercel.app/
 
 ## Run Locally
 
