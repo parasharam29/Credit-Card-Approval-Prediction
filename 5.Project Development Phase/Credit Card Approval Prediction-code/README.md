@@ -6,7 +6,7 @@
 
 This contains everything you need to run your app locally.
 
- view your app in vercel.app:https://credit-card-approval-prediction-iota.vercel.app/
+ view your app in vercel:https://vercel.com/parasharam29s-projects/credit-card-approval-prediction1
 
 ## Run Locally
 
