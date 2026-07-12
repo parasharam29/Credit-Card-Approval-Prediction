@@ -2,6 +2,19 @@
 
 A modern web application that predicts credit card approval based on applicant information. The project provides an intuitive interface for analyzing applicant details, exploring datasets, comparing machine learning models, and generating real-time approval predictions.
 
+
+## 🌐 Live Demo
+
+**Vercel**
+
+View in Vercel: https://credit-card-approval-prediction1.vercel.app/
+
+---
+
+## Repository
+
+GitHub: https://github.com/parasharam29
+
 ---
 
 ## 📖 Project Overview
@@ -134,21 +147,6 @@ http://localhost:5173
 - Deliver a responsive and user-friendly interface.
 - Demonstrate modern web application development.
 
----
-
-## 🌐 Live Demo
-
-**Vercel**
-
-View in Vercel: https://credit-card-approval-prediction1.vercel.app/
-
----
-
-## Repository
-
-GitHub: https://github.com/parasharam29
-
----
 
 ## 📜 License
 
